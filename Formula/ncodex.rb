@@ -1,17 +1,17 @@
 class Ncodex < Formula
-  desc "Universal MCP bridge connecting any AI client to your PC with Swarm 2.0 and 12-language UI"
+  desc "Universal MCP bridge connecting any AI client to your PC with Swarm v3, Sculta 3D/CAD v2, and 12-language UI"
   homepage "https://github.com/GhosTnever-lkm/ncodex"
-  version "2.0.0"
+  version "2.1.0"
   license "MIT"
 
   on_macos do
-    url "https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/ncodex-2.0.0-macos.tar.gz"
-    sha256 "ea899b1621f05c2dd9fb70556700f55433973b243d3ecc5e441d2f3348bac64b"
+    url "https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.1.0/ncodex-2.1.0-macos.tar.gz"
+    sha256 "57fad1b7d143ca83d7a14540487566d6e5c44d5061f92b261bc1974f96b32b62"
   end
 
   on_linux do
-    url "https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.0.0/ncodex-2.0.0-linux.tar.gz"
-    sha256 "eb49d6988b184a21b481363cc6b99bd3fe7dfbe6abd3dc73d5d8b23bce2155fc"
+    url "https://github.com/GhosTnever-lkm/ncodex/releases/download/v2.1.0/ncodex-2.1.0-linux.tar.gz"
+    sha256 "8695291527e995e781b70237f154a2ed5ad22d4bdae6556922acbfdd9cb3b61c"
   end
 
   depends_on "python@3.12"
